@@ -55,16 +55,11 @@
 <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-555555?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555&color=EF93C4"/>
 </a>
 
-<a href="https://vercel.com/gouthami2" target="_blank">
-<img src="https://img.shields.io/badge/PORTFOLIO-VISIT-555555?style=for-the-badge&logo=vercel&logoColor=white&labelColor=555555&color=EF93C4"/>
-</a>
-
 <a href="mailto:gouthamiswa@gmail.com">
 <img src="https://img.shields.io/badge/GMAIL-CONTACT-555555?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555&color=EF93C4"/>
 </a>
 
 </p>
------
 
 <!-- =============== TECH STACK =============== -->
 
