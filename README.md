@@ -91,131 +91,7 @@
 
 ---
 
-<!-- =============== FEATURED PROJECTS =============== -->
 
-<h2>🚀 Featured Projects</h2>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🏥 Vitalis Hospital Dashboard</h3>
-
-<b>Tech:</b> React.js, Tailwind CSS, Redux Toolkit
-
-<p>
-A modern hospital management dashboard featuring patient management,
-doctor management, appointments, pharmacy, billing and analytics.
-</p>
-
-🔗 <b>GitHub:</b>
-<a href="https://github.com/Gouthami101198/Vitalis-Hospital-Dashboard">View Repository</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>🚗 Car Marketplace</h3>
-
-<b>Tech:</b> React.js, Tailwind CSS, JavaScript
-
-<p>
-A premium automotive marketplace featuring classic car collections,
-search, filters, car details and responsive design.
-</p>
-
-🔗 <b>Live:</b>
-<a href="https://car-classic.vercel.app/">View Website</a>
-
-<br/>
-
-🔗 <b>GitHub:</b>
-<a href="https://github.com/Gouthami101198/Car-Classic">View Repository</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>💄 Beauty E-Commerce Website</h3>
-
-<b>Tech:</b> React.js, Tailwind CSS, Context API
-
-<p>
-A luxury beauty shopping website featuring product listings,
-categories, product details, shopping cart, wishlist and filters.
-</p>
-
-🔗 <b>Live:</b> [YOUR_LIVE_LINK]
-
-<br/>
-
-🔗 <b>GitHub:</b> [YOUR_GITHUB_LINK]
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>🍔 Food Delivery Admin Dashboard</h3>
-
-<b>Tech:</b> React.js, Tailwind CSS
-
-<p>
-A complete food delivery admin dashboard featuring order management,
-restaurant management, delivery partners, customers, payments
-and analytics.
-</p>
-
-🔗 <b>Live:</b> [YOUR_LIVE_LINK]
-
-<br/>
-
-🔗 <b>GitHub:</b> [YOUR_GITHUB_LINK]
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>🏡 Real Estate Marketplace</h3>
-
-<b>Tech:</b> React.js, Vite, Tailwind CSS
-
-<p>
-A responsive real estate platform featuring property listings,
-advanced search, filters, sorting, wishlist and property details.
-</p>
-
-🔗 <b>Live:</b> [YOUR_LIVE_LINK]
-
-<br/>
-
-🔗 <b>GitHub:</b> [YOUR_GITHUB_LINK]
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>💼 Enterprise CRM Platform</h3>
-
-<b>Tech:</b> React.js, TypeScript, Redux Toolkit, Tailwind CSS
-
-<p>
-A modern CRM platform featuring lead management, sales pipeline,
-customer management, task tracking, notifications and analytics.
-</p>
-
-🔗 <b>Live:</b> [YOUR_LIVE_LINK]
-
-<br/>
-
-🔗 <b>GitHub:</b> [YOUR_GITHUB_LINK]
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -224,7 +100,131 @@ customer management, task tracking, notifications and analytics.
 <h2>📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gouthami101198&show_icons=true&theme=rose_pine&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=1A1B27"/>
+  <img width="49%" src="https://gi<!-- =============== FEATURED PROJECTS =============== -->
+
+<h2>🚀 Featured Projects</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>💼 Enterprise CRM Platform</h3>
+
+<b>Tech:</b> React.js, TypeScript, Redux Toolkit, Tailwind CSS
+
+<p>
+A modern CRM user panel featuring lead management, sales pipeline,
+customer management, task tracking, notifications and analytics.
+</p>
+
+🔗 <b>Live:</b> <a href="[CRM_LIVE_URL]">View Live Website</a>
+
+<br/><br/>
+
+🔗 <b>GitHub:</b> <a href="[CRM_GITHUB_URL]">View Repository</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🍔 Food Delivery Admin Dashboard</h3>
+
+<b>Tech:</b> React.js, Tailwind CSS, JavaScript
+
+<p>
+A complete food delivery admin dashboard featuring order management,
+restaurant management, delivery partners, customers, payments and analytics.
+</p>
+
+🔗 <b>Live:</b> <a href="[FOOD_LIVE_URL]">View Live Website</a>
+
+<br/><br/>
+
+🔗 <b>GitHub:</b> <a href="[FOOD_GITHUB_URL]">View Repository</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🚘 Car Collection Website</h3>
+
+<b>Tech:</b> React.js, Tailwind CSS, Framer Motion
+
+<p>
+A premium automotive website showcasing luxury cars, sports cars,
+SUVs, car collections, comparisons and wishlist functionality.
+</p>
+
+🔗 <b>Live:</b> <a href="[CAR_LIVE_URL]">View Live Website</a>
+
+<br/><br/>
+
+🔗 <b>GitHub:</b> <a href="[CAR_GITHUB_URL]">View Repository</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🏡 Real Estate Marketplace</h3>
+
+<b>Tech:</b> React.js, Vite, Tailwind CSS, Framer Motion
+
+<p>
+A modern real estate platform featuring property listings,
+advanced search, filters, sorting, wishlist and property comparison.
+</p>
+
+🔗 <b>Live:</b> <a href="[REAL_ESTATE_LIVE_URL]">View Live Website</a>
+
+<br/><br/>
+
+🔗 <b>GitHub:</b> <a href="[REAL_ESTATE_GITHUB_URL]">View Repository</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>📊 Finance & Expense Dashboard</h3>
+
+<b>Tech:</b> React.js, JavaScript, Tailwind CSS
+
+<p>
+A finance dashboard featuring expense tracking, income management,
+financial summaries, transactions and data visualization.
+</p>
+
+🔗 <b>Live:</b> <a href="[FINANCE_LIVE_URL]">View Live Website</a>
+
+<br/><br/>
+
+🔗 <b>GitHub:</b> <a href="[FINANCE_GITHUB_URL]">View Repository</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>📦 Product Management Dashboard</h3>
+
+<b>Tech:</b> React.js, Vite, Axios, DummyJSON API
+
+<p>
+A product management application featuring product listings,
+search, filters, product details and API integration.
+</p>
+
+🔗 <b>Live:</b> <a href="[PRODUCT_LIVE_URL]">View Live Website</a>
+
+<br/><br/>
+
+🔗 <b>GitHub:</b> <a href="[PRODUCT_GITHUB_URL]">View Repository</a>
+
+</td>
+</tr>
+</table>thub-readme-stats.vercel.app/api?username=Gouthami101198&show_icons=true&theme=rose_pine&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=1A1B27"/>
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gouthami101198&layout=compact&theme=rose_pine&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=1A1B27"/>
 </p>
 
