@@ -100,7 +100,22 @@
 <h2>📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img width="49%" src="https://gi
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Gouthami101198&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=555555"
+    alt="Gouthami's GitHub Stats"
+  />
+</p>
+
+<!-- =============== GITHUB STREAK =============== -->
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Gouthami101198&theme=default&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=555555&currStreakNum=FF69B4&sideNums=EF93C4&dates=888888"
+    alt="Gouthami's GitHub Streak"
+  />
+</p>
+
+<!-- =============== END STATISTICS =============== -->
     
 <!-- =============== FEATURED PROJECTS =============== -->
 
@@ -312,15 +327,6 @@ product details, search, filters, shopping cart and wishlist.
 
 <!-- =============== END FEATURED PROJECTS =============== -->
 
-<!-- =============== GITHUB STREAK =============== -->
-
-<h2>🔥 GitHub Streak</h2>
-
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Gouthami101198&theme=rose-pine&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0"/>
-</p>
-
----
 
 <!-- =============== CONTRIBUTION GRAPH =============== -->
 
