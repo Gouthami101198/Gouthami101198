@@ -248,52 +248,6 @@ customer management, task tracking, notifications and analytics.
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gouthami101198&bg_color=1A1B27&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true"/>
 </p>
 
----
-
-<!-- =============== CONTRIBUTION SNAKE =============== -->
-
-<h2>🐍 Contribution Snake</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Gouthami101198/Gouthami101198/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/>
-</p>
-
-<!--
-  GITHUB ACTION SETUP:
-
-  Create .github/workflows/snake.yml
-
-  Add the following workflow:
-
-  name: Generate Contribution Snake
-
-  on:
-    schedule:
-      - cron: "0 0 * * *"
-    workflow_dispatch:
-
-  permissions:
-    contents: write
-
-  jobs:
-    generate:
-      runs-on: ubuntu-latest
-      steps:
-        - uses: Platane/snk@v3
-          with:
-            github_user_name: Gouthami101198
-            outputs: |
-              dist/github-contribution-grid-snake.svg
-        - uses: crazy-max/ghaction-github-pages@v4
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
--->
-
----
-
 <!-- =============== DEV QUOTE =============== -->
 
 <h2>💡 Developer Quote</h2>
@@ -309,15 +263,11 @@ customer management, task tracking, notifications and analytics.
 <h2>📁 Portfolio</h2>
 
 <p>
-  🌐 <b>Portfolio:</b> [YOUR_PORTFOLIO_URL]
+  💼 <b>LinkedIn:</b> [https://www.linkedin.com/in/gouthami-c-b9044319a/]
 </p>
 
 <p>
-  💼 <b>LinkedIn:</b> [YOUR_LINKEDIN_URL]
-</p>
-
-<p>
-  📧 <b>Email:</b> [YOUR_EMAIL]
+  📧 <b>Email:</b> [gouthamiswa@gmail.com]
 </p>
 
 ---
@@ -335,7 +285,3 @@ customer management, task tracking, notifications and analytics.
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=footer&animation=fadeIn"/>
 </p>
-
-<h4 align="center">
-  ✨ Designed with Love by Gouthami C ✨
-</h4>
