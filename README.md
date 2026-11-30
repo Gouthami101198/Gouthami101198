@@ -88,6 +88,131 @@
   <b>Frontend Development</b>
 </p>
 
+<!-- ================= FEATURED PROJECTS ================= -->
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏥 Vitalis Hospital Dashboard</h3>
+
+<strong>Tech:</strong> React.js, Tailwind CSS, Redux Toolkit
+
+<p>
+A modern hospital management dashboard featuring patient management,
+doctor management, appointments, billing, pharmacy, and analytics.
+</p>
+
+🔗 <strong>GitHub:</strong>
+<a href="https://github.com/Gouthami101198/Vitalis-Hospital-Dashboard">
+View Repository
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🚗 Car Marketplace</h3>
+
+<strong>Tech:</strong> React.js, Tailwind CSS, JavaScript
+
+<p>
+A premium car marketplace featuring classic car collections,
+search, filters, car details, wishlist, and responsive UI.
+</p>
+
+🔗 <strong>Live:</strong>
+<a href="https://car-classic.vercel.app/">
+View Website
+</a>
+
+🔗 <strong>GitHub:</strong>
+<a href="https://github.com/Gouthami101198/Car-Classic">
+View Repository
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>💄 Beauty E-Commerce Website</h3>
+
+<strong>Tech:</strong> React.js, Tailwind CSS, Context API
+
+<p>
+A luxury beauty shopping website featuring product listings,
+categories, product details, shopping cart, wishlist, and filters.
+</p>
+
+🔗 <strong>Live:</strong> [YOUR_LIVE_LINK]
+
+🔗 <strong>GitHub:</strong> [YOUR_REPOSITORY_LINK]
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🍔 Food Delivery Admin Dashboard</h3>
+
+<strong>Tech:</strong> React.js, Tailwind CSS, JavaScript
+
+<p>
+A complete food delivery admin panel with dashboard analytics,
+order management, restaurant management, delivery partners,
+customers, payments, and promotions.
+</p>
+
+🔗 <strong>Live:</strong> [YOUR_LIVE_LINK]
+
+🔗 <strong>GitHub:</strong> [YOUR_REPOSITORY_LINK]
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏡 Real Estate Marketplace</h3>
+
+<strong>Tech:</strong> React.js, Vite, Tailwind CSS
+
+<p>
+A responsive real estate platform featuring property listings,
+advanced search, filters, sorting, property details, wishlist,
+and comparison functionality.
+</p>
+
+🔗 <strong>Live:</strong> [YOUR_LIVE_LINK]
+
+🔗 <strong>GitHub:</strong> [YOUR_REPOSITORY_LINK]
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>💼 Enterprise CRM Platform</h3>
+
+<strong>Tech:</strong> React.js, TypeScript, Redux Toolkit, Tailwind CSS
+
+<p>
+A modern CRM user panel featuring lead management, sales pipeline,
+customer management, task tracking, reports, and analytics.
+</p>
+
+🔗 <strong>Live:</strong> [YOUR_LIVE_LINK]
+
+🔗 <strong>GitHub:</strong> [YOUR_REPOSITORY_LINK]
+
+</td>
+</tr>
+</table>
+
+<!-- ================= END PROJECTS ================= -->
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,redux,nextjs&theme=light" alt="Frontend Technologies">
 </p>
