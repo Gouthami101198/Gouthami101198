@@ -263,17 +263,14 @@ and exploring new technologies.
 <h2>📈 Contribution Graph</h2>
 
 <p align="center">
-  <a href="https://github.com/Gouthami101198">
-    <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=Gouthami101198&bg_color=ffffff&color=EF93C4&line=FF69B4&point=EF93C4&area=true&hide_border=true"
-      alt="Gouthami's GitHub Contribution Graph"
-      width="100%"
-    />
-  </a>
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gouthami101198&theme=rose_pine"
+    alt="Gouthami's GitHub Contribution Graph"
+    width="100%"
+  />
 </p>
 
 ---
-
 <!-- =============== DEV QUOTE =============== -->
 
 <h2>💡 Developer Quote</h2>
