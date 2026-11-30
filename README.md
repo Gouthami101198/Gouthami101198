@@ -125,13 +125,9 @@
 
 <table width="100%">
 <tr>
-
-<!-- PROJECT 1 -->
-
 <td width="50%" valign="top">
 
 <h3>💼 Enterprise CRM Platform</h3>
-
 <b>Tech:</b> React.js, TypeScript, Redux Toolkit, Tailwind CSS
 
 <p>
@@ -139,21 +135,15 @@ A modern CRM platform featuring lead management, sales pipeline,
 customer management, task tracking, notifications and analytics.
 </p>
 
-🔗 <b>Live:</b>
-<a href="https://enterprise-crm-platform-userside.vercel.app/" target="_blank">View Live Website</a>
-
+🔗 <b>Live:</b> <a href="https://enterprise-crm-platform-userside.vercel.app/" target="_blank">View Live Website</a>
 <br>
-
-🔗 <b>GitHub:</b> Repository link not provided
+🔗 <b>GitHub:</b> <a href="https://github.com/Gouthami101198/Enterprise-CRM-Platform--Userside-" target="_blank">View Repository</a>
 
 </td>
-
-<!-- PROJECT 2 -->
 
 <td width="50%" valign="top">
 
 <h3>🍔 Food Delivery Admin Dashboard</h3>
-
 <b>Tech:</b> React.js, Tailwind CSS, JavaScript
 
 <p>
@@ -161,24 +151,17 @@ A complete food delivery admin dashboard featuring order management,
 restaurant management, delivery partners, customers, payments and analytics.
 </p>
 
-🔗 <b>Live:</b>
-<a href="https://food-delivery-gut2.vercel.app/" target="_blank">View Live Website</a>
-
+🔗 <b>Live:</b> <a href="https://food-delivery-gut2.vercel.app/" target="_blank">View Live Website</a>
 <br>
-
-🔗 <b>GitHub:</b> Repository link not provided
+🔗 <b>GitHub:</b> <a href="https://github.com/Gouthami101198/Food-Delivery" target="_blank">View Repository</a>
 
 </td>
 </tr>
 
 <tr>
-
-<!-- PROJECT 3 -->
-
 <td width="50%" valign="top">
 
 <h3>🚘 Car Collection Website</h3>
-
 <b>Tech:</b> React.js, Tailwind CSS, Framer Motion
 
 <p>
@@ -186,21 +169,15 @@ A premium automotive website showcasing luxury cars, sports cars,
 SUVs, supercars, car collections and comparison features.
 </p>
 
-🔗 <b>Live:</b>
-<a href="https://car-collection-website-wf9e.vercel.app/" target="_blank">View Live Website</a>
-
+🔗 <b>Live:</b> <a href="https://car-collection-website-wf9e.vercel.app/" target="_blank">View Live Website</a>
 <br>
-
-🔗 <b>GitHub:</b> Repository link not provided
+🔗 <b>GitHub:</b> <a href="https://github.com/Gouthami101198/Car-Collection-Website" target="_blank">View Repository</a>
 
 </td>
-
-<!-- PROJECT 4 -->
 
 <td width="50%" valign="top">
 
 <h3>🏡 Real Estate Marketplace</h3>
-
 <b>Tech:</b> React.js, Vite, Tailwind CSS, Framer Motion
 
 <p>
@@ -208,24 +185,17 @@ A modern real estate platform featuring property listings,
 advanced search, filters, sorting, wishlist and property comparison.
 </p>
 
-🔗 <b>Live:</b>
-<a href="https://real-estate-marketplace-flax-one.vercel.app/" target="_blank">View Live Website</a>
-
+🔗 <b>Live:</b> <a href="https://real-estate-marketplace-flax-one.vercel.app/" target="_blank">View Live Website</a>
 <br>
-
-🔗 <b>GitHub:</b> Repository link not provided
+🔗 <b>GitHub:</b> <a href="https://github.com/Gouthami101198/Real-Estate-Marketplace" target="_blank">View Repository</a>
 
 </td>
 </tr>
 
 <tr>
-
-<!-- PROJECT 5 -->
-
 <td width="50%" valign="top">
 
 <h3>📊 Finance & Expense Dashboard</h3>
-
 <b>Tech:</b> React.js, JavaScript, Tailwind CSS
 
 <p>
@@ -233,21 +203,15 @@ A finance management dashboard featuring income tracking,
 expense management, transactions, financial summaries and analytics.
 </p>
 
-🔗 <b>Live:</b>
-<a href="https://finance-dashboard-wrh2.vercel.app/" target="_blank">View Live Website</a>
-
+🔗 <b>Live:</b> <a href="https://finance-dashboard-wrh2.vercel.app/" target="_blank">View Live Website</a>
 <br>
-
-🔗 <b>GitHub:</b> Repository link not provided
+🔗 <b>GitHub:</b> <a href="https://github.com/Gouthami101198/Finance-Dashboard" target="_blank">View Repository</a>
 
 </td>
-
-<!-- PROJECT 6 -->
 
 <td width="50%" valign="top">
 
 <h3>📦 Product Management Dashboard</h3>
-
 <b>Tech:</b> React.js, Vite, Axios, DummyJSON API
 
 <p>
@@ -256,23 +220,16 @@ search, filters, product details, CRUD operations and API integration.
 </p>
 
 🔗 <b>Live:</b> Coming Soon
-
 <br>
-
-🔗 <b>GitHub:</b>
-<a href="https://github.com/Gouthami101198/Product-Management-Dashboard" target="_blank">View Repository</a>
+🔗 <b>GitHub:</b> <a href="https://github.com/Gouthami101198/Product-Management-Dashboard" target="_blank">View Repository</a>
 
 </td>
 </tr>
 
 <tr>
-
-<!-- PROJECT 7 -->
-
 <td width="50%" valign="top">
 
 <h3>🏥 Hospital Management Dashboard</h3>
-
 <b>Tech:</b> React.js, Tailwind CSS, Redux Toolkit
 
 <p>
@@ -280,13 +237,9 @@ A modern hospital administration dashboard featuring patient management,
 doctor management, appointments, pharmacy, billing and analytics.
 </p>
 
-🔗 <b>Live:</b>
-<a href="https://hospital-dashboard-i9nn.vercel.app/" target="_blank">View Live Website</a>
-
+🔗 <b>Live:</b> <a href="https://hospital-dashboard-i9nn.vercel.app/" target="_blank">View Live Website</a>
 <br>
-
-🔗 <b>GitHub:</b>
-<a href="https://github.com/Gouthami101198/Vitalis-Hospital-Dashboard" target="_blank">View Repository</a>
+🔗 <b>GitHub:</b> <a href="https://github.com/Gouthami101198/Vitalis-Hospital-Dashboard" target="_blank">View Repository</a>
 
 </td>
 
@@ -295,13 +248,12 @@ doctor management, appointments, pharmacy, billing and analytics.
 <h3>✨ More Projects Coming Soon!</h3>
 
 <p>
-Continuously building creative, responsive and user-friendly
-web applications while exploring new technologies.
+Continuously learning, building creative applications
+and exploring new technologies.
 </p>
 
 </td>
 </tr>
-
 </table>
 
 <!-- =============== END FEATURED PROJECTS =============== -->
