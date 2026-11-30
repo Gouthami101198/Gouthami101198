@@ -89,12 +89,6 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vercel"/>
 </p>
 
----
-
-
-
----
-
 <!-- =============== GITHUB STATISTICS =============== -->
 
 <h2>📊 GitHub Statistics</h2>
@@ -129,8 +123,11 @@
 
 <h2>🚀 Featured Projects</h2>
 
-<table>
+<table width="100%">
 <tr>
+
+<!-- PROJECT 1 -->
+
 <td width="50%" valign="top">
 
 <h3>💼 Enterprise CRM Platform</h3>
@@ -142,13 +139,13 @@ A modern CRM platform featuring lead management, sales pipeline,
 customer management, task tracking, notifications and analytics.
 </p>
 
-🔗 <b>Live:</b> <a href="[CRM_LIVE_URL]">View Live Website</a>
-
-<br/><br/>
-
-🔗 <b>GitHub:</b> <a href="[CRM_GITHUB_URL]">View Repository</a>
+🔗 <b>Live:</b> <a href="CRM_LIVE_URL">View Live Website</a>
+<br>
+🔗 <b>GitHub:</b> <a href="CRM_GITHUB_URL">View Repository</a>
 
 </td>
+
+<!-- PROJECT 2 -->
 
 <td width="50%" valign="top">
 
@@ -161,16 +158,17 @@ A complete food delivery admin dashboard featuring order management,
 restaurant management, delivery partners, customers, payments and analytics.
 </p>
 
-🔗 <b>Live:</b> <a href="[FOOD_LIVE_URL]">View Live Website</a>
-
-<br/><br/>
-
-🔗 <b>GitHub:</b> <a href="[FOOD_GITHUB_URL]">View Repository</a>
+🔗 <b>Live:</b> <a href="FOOD_LIVE_URL">View Live Website</a>
+<br>
+🔗 <b>GitHub:</b> <a href="FOOD_GITHUB_URL">View Repository</a>
 
 </td>
 </tr>
 
 <tr>
+
+<!-- PROJECT 3 -->
+
 <td width="50%" valign="top">
 
 <h3>🚘 Car Collection Website</h3>
@@ -179,16 +177,16 @@ restaurant management, delivery partners, customers, payments and analytics.
 
 <p>
 A premium automotive website showcasing luxury cars, sports cars,
-SUVs, car collections, comparisons and wishlist functionality.
+SUVs, supercars, car collections, comparisons and wishlist functionality.
 </p>
 
-🔗 <b>Live:</b> <a href="[CAR_COLLECTION_LIVE_URL]">View Live Website</a>
-
-<br/><br/>
-
-🔗 <b>GitHub:</b> <a href="[CAR_COLLECTION_GITHUB_URL]">View Repository</a>
+🔗 <b>Live:</b> <a href="CAR_LIVE_URL">View Live Website</a>
+<br>
+🔗 <b>GitHub:</b> <a href="CAR_GITHUB_URL">View Repository</a>
 
 </td>
+
+<!-- PROJECT 4 -->
 
 <td width="50%" valign="top">
 
@@ -201,16 +199,17 @@ A modern real estate platform featuring property listings,
 advanced search, filters, sorting, wishlist and property comparison.
 </p>
 
-🔗 <b>Live:</b> <a href="[REAL_ESTATE_LIVE_URL]">View Live Website</a>
-
-<br/><br/>
-
-🔗 <b>GitHub:</b> <a href="[REAL_ESTATE_GITHUB_URL]">View Repository</a>
+🔗 <b>Live:</b> <a href="REAL_ESTATE_LIVE_URL">View Live Website</a>
+<br>
+🔗 <b>GitHub:</b> <a href="REAL_ESTATE_GITHUB_URL">View Repository</a>
 
 </td>
 </tr>
 
 <tr>
+
+<!-- PROJECT 5 -->
+
 <td width="50%" valign="top">
 
 <h3>📊 Finance & Expense Dashboard</h3>
@@ -222,13 +221,13 @@ A finance management dashboard featuring income tracking,
 expense management, transactions, financial summaries and analytics.
 </p>
 
-🔗 <b>Live:</b> <a href="[FINANCE_LIVE_URL]">View Live Website</a>
-
-<br/><br/>
-
-🔗 <b>GitHub:</b> <a href="[FINANCE_GITHUB_URL]">View Repository</a>
+🔗 <b>Live:</b> <a href="FINANCE_LIVE_URL">View Live Website</a>
+<br>
+🔗 <b>GitHub:</b> <a href="FINANCE_GITHUB_URL">View Repository</a>
 
 </td>
+
+<!-- PROJECT 6 -->
 
 <td width="50%" valign="top">
 
@@ -238,19 +237,20 @@ expense management, transactions, financial summaries and analytics.
 
 <p>
 A product management application featuring product listings,
-search, filters, product details and API integration.
+search, filters, product details, CRUD operations and API integration.
 </p>
 
-🔗 <b>Live:</b> <a href="[PRODUCT_LIVE_URL]">View Live Website</a>
-
-<br/><br/>
-
-🔗 <b>GitHub:</b> <a href="[PRODUCT_GITHUB_URL]">View Repository</a>
+🔗 <b>Live:</b> <a href="PRODUCT_LIVE_URL">View Live Website</a>
+<br>
+🔗 <b>GitHub:</b> <a href="PRODUCT_GITHUB_URL">View Repository</a>
 
 </td>
 </tr>
 
 <tr>
+
+<!-- PROJECT 7 -->
+
 <td width="50%" valign="top">
 
 <h3>🏥 Hospital Management Dashboard</h3>
@@ -258,18 +258,18 @@ search, filters, product details and API integration.
 <b>Tech:</b> React.js, Tailwind CSS, Redux Toolkit
 
 <p>
-A hospital administration dashboard featuring patient management,
+A modern hospital administration dashboard featuring patient management,
 doctor management, appointments, pharmacy, billing and analytics.
 </p>
 
-🔗 <b>Live:</b> <a href="[HOSPITAL_LIVE_URL]">View Live Website</a>
-
-<br/><br/>
-
+🔗 <b>Live:</b> <a href="HOSPITAL_LIVE_URL">View Live Website</a>
+<br>
 🔗 <b>GitHub:</b>
 <a href="https://github.com/Gouthami101198/Vitalis-Hospital-Dashboard">View Repository</a>
 
 </td>
+
+<!-- PROJECT 8 -->
 
 <td width="50%" valign="top">
 
@@ -282,16 +282,17 @@ A responsive chat application inspired by WhatsApp and Messenger,
 featuring authentication, conversations, chat interface and user profiles.
 </p>
 
-🔗 <b>Live:</b> <a href="[CHAT_LIVE_URL]">View Live Website</a>
-
-<br/><br/>
-
-🔗 <b>GitHub:</b> <a href="[CHAT_GITHUB_URL]">View Repository</a>
+🔗 <b>Live:</b> <a href="CHAT_LIVE_URL">View Live Website</a>
+<br>
+🔗 <b>GitHub:</b> <a href="CHAT_GITHUB_URL">View Repository</a>
 
 </td>
 </tr>
 
 <tr>
+
+<!-- PROJECT 9 -->
+
 <td width="50%" valign="top">
 
 <h3>💄 Beauty E-Commerce Website</h3>
@@ -300,16 +301,16 @@ featuring authentication, conversations, chat interface and user profiles.
 
 <p>
 A luxury beauty shopping website featuring product listings,
-categories, shopping cart, wishlist, filters and responsive design.
+categories, product details, shopping cart, wishlist and filters.
 </p>
 
-🔗 <b>Live:</b> <a href="[BEAUTY_LIVE_URL]">View Live Website</a>
-
-<br/><br/>
-
-🔗 <b>GitHub:</b> <a href="[BEAUTY_GITHUB_URL]">View Repository</a>
+🔗 <b>Live:</b> <a href="BEAUTY_LIVE_URL">View Live Website</a>
+<br>
+🔗 <b>GitHub:</b> <a href="BEAUTY_GITHUB_URL">View Repository</a>
 
 </td>
+
+<!-- PROJECT 10 -->
 
 <td width="50%" valign="top">
 
@@ -322,11 +323,9 @@ A modern e-commerce application featuring product collections,
 product details, search, filters, shopping cart and wishlist.
 </p>
 
-🔗 <b>Live:</b> <a href="[ECOMMERCE_LIVE_URL]">View Live Website</a>
-
-<br/><br/>
-
-🔗 <b>GitHub:</b> <a href="[ECOMMERCE_GITHUB_URL]">View Repository</a>
+🔗 <b>Live:</b> <a href="ECOMMERCE_LIVE_URL">View Live Website</a>
+<br>
+🔗 <b>GitHub:</b> <a href="ECOMMERCE_GITHUB_URL">View Repository</a>
 
 </td>
 </tr>
