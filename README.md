@@ -258,18 +258,24 @@ and exploring new technologies.
 
 <!-- =============== END FEATURED PROJECTS =============== -->
 
-<!-- =============== CONTRIBUTION GRAPH =============== -->
+<!-- =============== GITHUB STATISTICS =============== -->
 
-<h2>📈 Contribution Graph</h2>
+<h2>📊 GitHub Statistics</h2>
 
 <p align="center">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gouthami101198&theme=rose_pine"
-    alt="Gouthami's GitHub Contribution Graph"
-    width="100%"
+    width="48%"
+    src="https://github-readme-stats.vercel.app/api?username=Gouthami101198&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=EF93C4&icon_color=FF69B4&text_color=555555"
+    alt="GitHub Statistics"
+  />
+  <img
+    width="48%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gouthami101198&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=EF93C4&text_color=555555"
+    alt="Most Used Languages"
   />
 </p>
 
+---
 ---
 <!-- =============== DEV QUOTE =============== -->
 
