@@ -50,21 +50,21 @@
 <h2>🌐 Connect with Me</h2>
 
 <p align="left">
-  <a href="[YOUR_LINKEDIN_URL]">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="[YOUR_PORTFOLIO_URL]">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-FF69B4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-  <a href="mailto:[YOUR_EMAIL]">
-    <img src="https://img.shields.io/badge/Gmail-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="[YOUR_INSTAGRAM_URL]">
-    <img src="https://img.shields.io/badge/Instagram-Follow-EF93C4?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</p>
 
----
+<a href="https://www.linkedin.com/in/gouthami-c/" target="_blank">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-555555?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555&color=EF93C4"/>
+</a>
+
+<a href="https://vercel.com/gouthami2" target="_blank">
+<img src="https://img.shields.io/badge/PORTFOLIO-VISIT-555555?style=for-the-badge&logo=vercel&logoColor=white&labelColor=555555&color=EF93C4"/>
+</a>
+
+<a href="mailto:gouthamiswa@gmail.com">
+<img src="https://img.shields.io/badge/GMAIL-CONTACT-555555?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555&color=EF93C4"/>
+</a>
+
+</p>
+-----
 
 <!-- =============== TECH STACK =============== -->
 
