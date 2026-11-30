@@ -139,9 +139,12 @@ A modern CRM platform featuring lead management, sales pipeline,
 customer management, task tracking, notifications and analytics.
 </p>
 
-🔗 <b>Live:</b> <a href="CRM_LIVE_URL">View Live Website</a>
+🔗 <b>Live:</b>
+<a href="https://enterprise-crm-platform-userside.vercel.app/" target="_blank">View Live Website</a>
+
 <br>
-🔗 <b>GitHub:</b> <a href="CRM_GITHUB_URL">View Repository</a>
+
+🔗 <b>GitHub:</b> Repository link not provided
 
 </td>
 
@@ -158,9 +161,12 @@ A complete food delivery admin dashboard featuring order management,
 restaurant management, delivery partners, customers, payments and analytics.
 </p>
 
-🔗 <b>Live:</b> <a href="FOOD_LIVE_URL">View Live Website</a>
+🔗 <b>Live:</b>
+<a href="https://food-delivery-gut2.vercel.app/" target="_blank">View Live Website</a>
+
 <br>
-🔗 <b>GitHub:</b> <a href="FOOD_GITHUB_URL">View Repository</a>
+
+🔗 <b>GitHub:</b> Repository link not provided
 
 </td>
 </tr>
@@ -177,12 +183,15 @@ restaurant management, delivery partners, customers, payments and analytics.
 
 <p>
 A premium automotive website showcasing luxury cars, sports cars,
-SUVs, supercars, car collections, comparisons and wishlist functionality.
+SUVs, supercars, car collections and comparison features.
 </p>
 
-🔗 <b>Live:</b> <a href="CAR_LIVE_URL">View Live Website</a>
+🔗 <b>Live:</b>
+<a href="https://car-collection-website-wf9e.vercel.app/" target="_blank">View Live Website</a>
+
 <br>
-🔗 <b>GitHub:</b> <a href="CAR_GITHUB_URL">View Repository</a>
+
+🔗 <b>GitHub:</b> Repository link not provided
 
 </td>
 
@@ -199,9 +208,12 @@ A modern real estate platform featuring property listings,
 advanced search, filters, sorting, wishlist and property comparison.
 </p>
 
-🔗 <b>Live:</b> <a href="REAL_ESTATE_LIVE_URL">View Live Website</a>
+🔗 <b>Live:</b>
+<a href="https://real-estate-marketplace-flax-one.vercel.app/" target="_blank">View Live Website</a>
+
 <br>
-🔗 <b>GitHub:</b> <a href="REAL_ESTATE_GITHUB_URL">View Repository</a>
+
+🔗 <b>GitHub:</b> Repository link not provided
 
 </td>
 </tr>
@@ -221,9 +233,12 @@ A finance management dashboard featuring income tracking,
 expense management, transactions, financial summaries and analytics.
 </p>
 
-🔗 <b>Live:</b> <a href="FINANCE_LIVE_URL">View Live Website</a>
+🔗 <b>Live:</b>
+<a href="https://finance-dashboard-wrh2.vercel.app/" target="_blank">View Live Website</a>
+
 <br>
-🔗 <b>GitHub:</b> <a href="FINANCE_GITHUB_URL">View Repository</a>
+
+🔗 <b>GitHub:</b> Repository link not provided
 
 </td>
 
@@ -240,9 +255,12 @@ A product management application featuring product listings,
 search, filters, product details, CRUD operations and API integration.
 </p>
 
-🔗 <b>Live:</b> <a href="PRODUCT_LIVE_URL">View Live Website</a>
+🔗 <b>Live:</b> Coming Soon
+
 <br>
-🔗 <b>GitHub:</b> <a href="PRODUCT_GITHUB_URL">View Repository</a>
+
+🔗 <b>GitHub:</b>
+<a href="https://github.com/Gouthami101198/Product-Management-Dashboard" target="_blank">View Repository</a>
 
 </td>
 </tr>
@@ -262,70 +280,24 @@ A modern hospital administration dashboard featuring patient management,
 doctor management, appointments, pharmacy, billing and analytics.
 </p>
 
-🔗 <b>Live:</b> <a href="HOSPITAL_LIVE_URL">View Live Website</a>
+🔗 <b>Live:</b>
+<a href="https://hospital-dashboard-i9nn.vercel.app/" target="_blank">View Live Website</a>
+
 <br>
+
 🔗 <b>GitHub:</b>
-<a href="https://github.com/Gouthami101198/Vitalis-Hospital-Dashboard">View Repository</a>
+<a href="https://github.com/Gouthami101198/Vitalis-Hospital-Dashboard" target="_blank">View Repository</a>
 
 </td>
 
-<!-- PROJECT 8 -->
-
 <td width="50%" valign="top">
 
-<h3>💬 Chat Application</h3>
-
-<b>Tech:</b> React.js, JavaScript, CSS
+<h3>✨ More Projects Coming Soon!</h3>
 
 <p>
-A responsive chat application inspired by WhatsApp and Messenger,
-featuring authentication, conversations, chat interface and user profiles.
+Continuously building creative, responsive and user-friendly
+web applications while exploring new technologies.
 </p>
-
-🔗 <b>Live:</b> <a href="CHAT_LIVE_URL">View Live Website</a>
-<br>
-🔗 <b>GitHub:</b> <a href="CHAT_GITHUB_URL">View Repository</a>
-
-</td>
-</tr>
-
-<tr>
-
-<!-- PROJECT 9 -->
-
-<td width="50%" valign="top">
-
-<h3>💄 Beauty E-Commerce Website</h3>
-
-<b>Tech:</b> React.js, Tailwind CSS, Context API
-
-<p>
-A luxury beauty shopping website featuring product listings,
-categories, product details, shopping cart, wishlist and filters.
-</p>
-
-🔗 <b>Live:</b> <a href="BEAUTY_LIVE_URL">View Live Website</a>
-<br>
-🔗 <b>GitHub:</b> <a href="BEAUTY_GITHUB_URL">View Repository</a>
-
-</td>
-
-<!-- PROJECT 10 -->
-
-<td width="50%" valign="top">
-
-<h3>🛍️ E-Commerce Website</h3>
-
-<b>Tech:</b> React.js, Tailwind CSS, React Router
-
-<p>
-A modern e-commerce application featuring product collections,
-product details, search, filters, shopping cart and wishlist.
-</p>
-
-🔗 <b>Live:</b> <a href="ECOMMERCE_LIVE_URL">View Live Website</a>
-<br>
-🔗 <b>GitHub:</b> <a href="ECOMMERCE_GITHUB_URL">View Repository</a>
 
 </td>
 </tr>
