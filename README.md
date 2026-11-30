@@ -258,14 +258,21 @@ and exploring new technologies.
 
 <!-- =============== END FEATURED PROJECTS =============== -->
 
-
 <!-- =============== CONTRIBUTION GRAPH =============== -->
 
 <h2>📈 Contribution Graph</h2>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gouthami101198&bg_color=1A1B27&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true"/>
+  <a href="https://github.com/Gouthami101198">
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=Gouthami101198&bg_color=ffffff&color=EF93C4&line=FF69B4&point=EF93C4&area=true&hide_border=true"
+      alt="Gouthami's GitHub Contribution Graph"
+      width="100%"
+    />
+  </a>
 </p>
+
+---
 
 <!-- =============== DEV QUOTE =============== -->
 
