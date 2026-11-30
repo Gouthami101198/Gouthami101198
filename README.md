@@ -101,22 +101,30 @@
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Gouthami101198&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=555555"
-    alt="Gouthami's GitHub Stats"
+    src="https://github-readme-stats.vercel.app/api?username=Gouthami101198&show_icons=true&theme=default&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=555555"
+    alt="GitHub Statistics"
+  />
+</p>
+
+<!-- =============== TOP LANGUAGES =============== -->
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gouthami101198&layout=compact&hide_border=true&title_color=EF93C4&text_color=555555"
+    alt="Top Languages"
   />
 </p>
 
 <!-- =============== GITHUB STREAK =============== -->
 
+<h2>🔥 GitHub Contribution Streak</h2>
+
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=Gouthami101198&theme=default&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=555555&currStreakNum=FF69B4&sideNums=EF93C4&dates=888888"
-    alt="Gouthami's GitHub Streak"
+    src="https://streak-stats.demolab.com?user=Gouthami101198&theme=default&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=555555&currStreakNum=FF69B4&sideNums=EF93C4"
+    alt="GitHub Streak"
   />
 </p>
-
-<!-- =============== END STATISTICS =============== -->
-    
 <!-- =============== FEATURED PROJECTS =============== -->
 
 <h2>🚀 Featured Projects</h2>
