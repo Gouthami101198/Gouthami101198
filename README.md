@@ -51,7 +51,7 @@
 
 <p align="left">
 
-<a href="https://www.linkedin.com/in/gouthami-c/" target="_blank">
+<a href="https://www.linkedin.com/in/gouthami-c-b9044319a/" target="_blank">
 <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-555555?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555&color=EF93C4"/>
 </a>
 
