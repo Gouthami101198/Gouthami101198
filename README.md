@@ -100,7 +100,9 @@
 <h2>📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img width="49%" src="https://gi<!-- =============== FEATURED PROJECTS =============== -->
+  <img width="49%" src="https://gi
+    
+<!-- =============== FEATURED PROJECTS =============== -->
 
 <h2>🚀 Featured Projects</h2>
 
@@ -113,7 +115,7 @@
 <b>Tech:</b> React.js, TypeScript, Redux Toolkit, Tailwind CSS
 
 <p>
-A modern CRM user panel featuring lead management, sales pipeline,
+A modern CRM platform featuring lead management, sales pipeline,
 customer management, task tracking, notifications and analytics.
 </p>
 
@@ -157,11 +159,11 @@ A premium automotive website showcasing luxury cars, sports cars,
 SUVs, car collections, comparisons and wishlist functionality.
 </p>
 
-🔗 <b>Live:</b> <a href="[CAR_LIVE_URL]">View Live Website</a>
+🔗 <b>Live:</b> <a href="[CAR_COLLECTION_LIVE_URL]">View Live Website</a>
 
 <br/><br/>
 
-🔗 <b>GitHub:</b> <a href="[CAR_GITHUB_URL]">View Repository</a>
+🔗 <b>GitHub:</b> <a href="[CAR_COLLECTION_GITHUB_URL]">View Repository</a>
 
 </td>
 
@@ -193,8 +195,8 @@ advanced search, filters, sorting, wishlist and property comparison.
 <b>Tech:</b> React.js, JavaScript, Tailwind CSS
 
 <p>
-A finance dashboard featuring expense tracking, income management,
-financial summaries, transactions and data visualization.
+A finance management dashboard featuring income tracking,
+expense management, transactions, financial summaries and analytics.
 </p>
 
 🔗 <b>Live:</b> <a href="[FINANCE_LIVE_URL]">View Live Website</a>
@@ -224,11 +226,91 @@ search, filters, product details and API integration.
 
 </td>
 </tr>
-</table>thub-readme-stats.vercel.app/api?username=Gouthami101198&show_icons=true&theme=rose_pine&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=1A1B27"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gouthami101198&layout=compact&theme=rose_pine&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=1A1B27"/>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏥 Hospital Management Dashboard</h3>
+
+<b>Tech:</b> React.js, Tailwind CSS, Redux Toolkit
+
+<p>
+A hospital administration dashboard featuring patient management,
+doctor management, appointments, pharmacy, billing and analytics.
 </p>
 
----
+🔗 <b>Live:</b> <a href="[HOSPITAL_LIVE_URL]">View Live Website</a>
+
+<br/><br/>
+
+🔗 <b>GitHub:</b>
+<a href="https://github.com/Gouthami101198/Vitalis-Hospital-Dashboard">View Repository</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>💬 Chat Application</h3>
+
+<b>Tech:</b> React.js, JavaScript, CSS
+
+<p>
+A responsive chat application inspired by WhatsApp and Messenger,
+featuring authentication, conversations, chat interface and user profiles.
+</p>
+
+🔗 <b>Live:</b> <a href="[CHAT_LIVE_URL]">View Live Website</a>
+
+<br/><br/>
+
+🔗 <b>GitHub:</b> <a href="[CHAT_GITHUB_URL]">View Repository</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>💄 Beauty E-Commerce Website</h3>
+
+<b>Tech:</b> React.js, Tailwind CSS, Context API
+
+<p>
+A luxury beauty shopping website featuring product listings,
+categories, shopping cart, wishlist, filters and responsive design.
+</p>
+
+🔗 <b>Live:</b> <a href="[BEAUTY_LIVE_URL]">View Live Website</a>
+
+<br/><br/>
+
+🔗 <b>GitHub:</b> <a href="[BEAUTY_GITHUB_URL]">View Repository</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🛍️ E-Commerce Website</h3>
+
+<b>Tech:</b> React.js, Tailwind CSS, React Router
+
+<p>
+A modern e-commerce application featuring product collections,
+product details, search, filters, shopping cart and wishlist.
+</p>
+
+🔗 <b>Live:</b> <a href="[ECOMMERCE_LIVE_URL]">View Live Website</a>
+
+<br/><br/>
+
+🔗 <b>GitHub:</b> <a href="[ECOMMERCE_GITHUB_URL]">View Repository</a>
+
+</td>
+</tr>
+
+</table>
+
+<!-- =============== END FEATURED PROJECTS =============== -->
 
 <!-- =============== GITHUB STREAK =============== -->
 
